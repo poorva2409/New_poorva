@@ -1,0 +1,4 @@
+Skillset:
+- Programming in Python, JavaScript
+- Git, C++
+
